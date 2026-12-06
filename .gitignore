@@ -1,0 +1,4 @@
+*.pt
+*.npy
+__pycache__/
+.DS_Store

@@ -1,0 +1,7 @@
+{
+  "kappa": 0.0001,
+  "log_mean": -2.480894297611443,
+  "log_std": 0.8759625275675367,
+  "domain": "x_norm = (ln(intensity_model_frame + kappa) - log_mean) / log_std",
+  "source": "normalization block of the restored v12 training-set manifest (baseline_v12_restored/manifest.json, rebuilt 2026-11-07 by job 28207980; matches the original v12 normalization at logged precision)"
+}
